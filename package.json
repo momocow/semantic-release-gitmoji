@@ -43,7 +43,7 @@
     "gitmoji-cli": "^8.1.1",
     "lodash.set": "^4.3.2",
     "lodash.shuffle": "^4.2.0",
-    "semantic-release": "^25.0.0",
+    "semantic-release": "^26.0.0",
     "sinon": "^8.1.1"
   },
   "dependencies": {
@@ -61,7 +61,7 @@
     "node-emoji": "^1.11.0"
   },
   "peerDependencies": {
-    "semantic-release": "<26"
+    "semantic-release": "<27"
   },
   "files": [
     "lib",
